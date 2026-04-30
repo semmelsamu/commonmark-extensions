@@ -21,9 +21,7 @@ class LaTexTest extends CommonMarkTest
         MARKDOWN;
 
         $expected = <<<'HTML'
-        <p>
-            <span class="latex-inline">$E = mc^2$</span>
-        </p>
+        <p><span class="latex-inline">$E = mc^2$</span></p>
         HTML;
 
         $this->assertMarkdown($expected, $markdown);
@@ -36,9 +34,7 @@ class LaTexTest extends CommonMarkTest
         MARKDOWN;
 
         $expected = <<<'HTML'
-        <p>
-            The famous equation <span class="latex-inline">$E = mc^2$</span> was proposed by Einstein.
-        </p>
+        <p>The famous equation <span class="latex-inline">$E = mc^2$</span> was proposed by Einstein.</p>
         HTML;
 
         $this->assertMarkdown($expected, $markdown);
@@ -135,9 +131,7 @@ class LaTexTest extends CommonMarkTest
         MARKDOWN;
 
         $expected = <<<'HTML'
-        <p>
-            We subscript the base as follows: <span class="latex-inline">$361_{10}$</span>, <span class="latex-inline">$\mathrm{C2FA}_{16}$</span>, <span class="latex-inline">$01001011_{2}$</span>
-        </p>
+        <p>We subscript the base as follows: <span class="latex-inline">$361_{10}$</span>, <span class="latex-inline">$\mathrm{C2FA}_{16}$</span>, <span class="latex-inline">$01001011_{2}$</span></p>
         HTML;
 
         $this->assertMarkdown($expected, $markdown);
