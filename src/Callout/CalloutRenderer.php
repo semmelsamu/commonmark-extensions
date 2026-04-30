@@ -33,8 +33,11 @@ final class CalloutRenderer implements NodeRendererInterface
             'div',
             ['class' => 'callout-title'],
             [
+                "\n",
                 ($this->renderIcon)($type),
+                "\n",
                 new HtmlElement('strong', ['class' => 'callout-title-inner'], $title, false),
+                "\n"
             ],
             false
         );
@@ -42,13 +45,13 @@ final class CalloutRenderer implements NodeRendererInterface
         $contentHtml = new HtmlElement(
             'div',
             ['class' => 'callout-content'],
-            $content
+            ["\n", $content, "\n"]
         );
 
         return new HtmlElement(
             'blockquote',
             ['class' => "callout callout-{$type}"],
-            [$titleHtml, $contentHtml]
+            ["\n", $titleHtml, "\n", $contentHtml, "\n"]
         );
     }
 }
