@@ -142,4 +142,27 @@ class LaTexTest extends CommonMarkTest
 
         $this->assertMarkdown($expected, $markdown);
     }
+
+    public function test_latex_preserve_newlines_between_lines_in_block(): void
+    {
+        $markdown = <<<'MARKDOWN'
+        $$
+        V = \text{span}\{v_1, v_2, \dots, v_n},
+        \qquad
+        T(v) = \lambda v \Leftrightarrow (A - \lambda I)v = 0.
+        $$
+        MARKDOWN;
+
+        $expected = <<<'HTML'
+        <div class="latex-block">
+        $$
+        V = \text{span}\{v_1, v_2, \dots, v_n},
+        \qquad
+        T(v) = \lambda v \Leftrightarrow (A - \lambda I)v = 0.
+        $$
+        </div>
+        HTML;
+
+        $this->assertMarkdown($expected, $markdown);
+    }
 }
