@@ -23,13 +23,13 @@ class CalloutTest extends CommonMarkTest
 
         $expected = <<<'HTML'
         <blockquote class="callout callout-note">
-            <div class="callout-title">
-                note
-                <strong class="callout-title-inner">Note</strong>
-            </div>
-            <div class="callout-content">
-                <p>This is a note callout</p>
-            </div>
+        <div class="callout-title">
+        note
+        <strong class="callout-title-inner">Note</strong>
+        </div>
+        <div class="callout-content">
+        <p>This is a note callout</p>
+        </div>
         </blockquote>
         HTML;
 
@@ -47,17 +47,15 @@ class CalloutTest extends CommonMarkTest
 
         $expected = <<<'HTML'
         <blockquote class="callout callout-warning">
-            <div class="callout-title">
-                warning
-                <strong class="callout-title-inner">Warning</strong>
-            </div>
-            <div class="callout-content">
-                <p>
-                    First line
-                    Second line
-                    Third line
-                </p>
-            </div>
+        <div class="callout-title">
+        warning
+        <strong class="callout-title-inner">Warning</strong>
+        </div>
+        <div class="callout-content">
+        <p>First line
+        Second line
+        Third line</p>
+        </div>
         </blockquote>
         HTML;
 
@@ -75,17 +73,17 @@ class CalloutTest extends CommonMarkTest
 
         $expected = <<<'HTML'
         <blockquote class="callout callout-tip">
-            <div class="callout-title">
-                tip
-                <strong class="callout-title-inner">Tip</strong>
-            </div>
-            <div class="callout-content">
-                <h1>Heading</h1>
-                <ul>
-                    <li>List item 1</li>
-                    <li>List item 2</li>
-                </ul>
-            </div>
+        <div class="callout-title">
+        tip
+        <strong class="callout-title-inner">Tip</strong>
+        </div>
+        <div class="callout-content">
+        <h1>Heading</h1>
+        <ul>
+        <li>List item 1</li>
+        <li>List item 2</li>
+        </ul>
+        </div>
         </blockquote>
         HTML;
 
@@ -100,7 +98,7 @@ class CalloutTest extends CommonMarkTest
 
         $expected = <<<'HTML'
         <blockquote>
-            <p>This is not a callout</p>
+        <p>This is not a callout</p>
         </blockquote>
         HTML;
 

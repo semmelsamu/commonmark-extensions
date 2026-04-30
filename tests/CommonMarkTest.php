@@ -40,17 +40,9 @@ class CommonMarkTest extends TestCase
     protected function assertHtml(string $expected, string $actual): void
     {
         $this->assertEquals(
-            $this->processHtml($expected),
-            $this->processHtml($actual)
+            trim($expected),
+            trim($actual)
         );
-    }
-
-    /**
-     * Post-process the HTML to make it easier to compare with the expected output.
-     */
-    private function processHtml(string $html): string
-    {
-        return trim($html);
     }
 
     /**

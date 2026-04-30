@@ -68,11 +68,19 @@ class VektorTest extends CommonMarkTest
         <div class="latex-block">$$v = \begin{pmatrix} v_1 \\ v_2 \\ \vdots \\ v_n \end{pmatrix}$$</div>
         <h3>Zeilenvektor</h3>
         <div class="latex-block">$$v = (v_1 \ v_2 \ \dots \ v_n)$$</div>
-        <blockquote class="callout callout-link"><div class="callout-title">link<strong class="callout-title-inner">Siehe auch</strong></div><div class="callout-content"><ul>
+        <blockquote class="callout callout-link">
+        <div class="callout-title">
+        link
+        <strong class="callout-title-inner">Siehe auch</strong>
+        </div>
+        <div class="callout-content">
+        <ul>
         <li><a href="Gleichheit von Vektoren">Gleichheit von Vektoren</a></li>
         <li><a href="Addition von Vektoren">Addition von Vektoren</a></li>
         <li><a href="Skalarmultiplikation">Skalarmultiplikation</a></li>
-        </ul></div></blockquote>
+        </ul>
+        </div>
+        </blockquote>
         HTML;
 
         $this->assertMarkdown($expected, $markdown);
