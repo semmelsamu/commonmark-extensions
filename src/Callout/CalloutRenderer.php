@@ -37,7 +37,7 @@ final class CalloutRenderer implements NodeRendererInterface
                 ($this->renderIcon)($type),
                 "\n",
                 new HtmlElement('strong', ['class' => 'callout-title-inner'], $title, false),
-                "\n"
+                "\n",
             ],
             false
         );
