@@ -20,7 +20,7 @@ class LaTexBlockRenderer implements NodeRendererInterface
         return new HtmlElement(
             'div',
             ['class' => 'latex-block'],
-            '$$'.$node->getLiteral().'$$'
+            "\n$$\n".$node->getLiteral()."\n$$\n"
         );
     }
 }
